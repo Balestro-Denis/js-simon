@@ -1,4 +1,4 @@
-// ELEMENTI
+// INSERISCO ELEMENTI
 const countdown = document.getElementById("countdown");
 const list = document.getElementById("numbers-list");
 const form = document.getElementById("answers-form");
@@ -9,10 +9,16 @@ const message = document.getElementById("message");
 const numbers = [];
 let time = 5;
 
-s;
-
 // FACCIO GENERARE DEI NUMERI CASUALI
 for (let i = 0; i < 5; i++) {
   const num = Math.floor(Math.random() * 50) + 1;
   numbers.push(num);
+}
+
+// STAMPO I NUMERI
+for (let i = 0; i < numbers.length; i++) {
+  const li = document.createElement("li");
+  li.innerText = numbers[i];
+  li.className = "fs-1 fw-bold";
+  list.appendChild(li);
 }
