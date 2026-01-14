@@ -22,3 +22,29 @@ for (let i = 0; i < numbers.length; i++) {
   li.className = "fs-1 fw-bold";
   list.appendChild(li);
 }
+//FACCIO IL COUNTDOWN DEI NUMERI
+countdown.innerText = time;
+const timer = setInterval(function () {
+  time--;
+  countdown.innerText = time;
+
+  if (time === 0) {
+    clearInterval(timer);
+    list.classList.add("d-none");
+    form.classList.remove("d-none");
+    countdown.innerText = "Tempo scaduto!";
+  }
+}, 1000);
+
+form.addEventListener("submit", function (e) {
+  e.preventDefault();
+
+  const userNumbers = [];
+
+  for (let i = 0; i < inputs.length; i++) {
+    userNumbers.push(parseInt(inputs[i].value));
+  }
+
+  let guessed = 0;
+  let guessedNumbers = [];
+});
