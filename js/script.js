@@ -47,4 +47,8 @@ form.addEventListener("submit", function (e) {
 
   let guessed = 0;
   let guessedNumbers = [];
+
+  //FACCIO LA STAMPA
+  message.innerText =
+    "Hai indovinato " + guessed + " numeri: " + guessedNumbers.join(", ");
 });
